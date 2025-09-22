@@ -4,11 +4,11 @@ const check = (event) => {
 if(age.value){
  if (age.value >= 18) {
 
-    result.innerHTML='eligibe to vote'
+    result.innerHTML='eligible to vote'
     result.style.color='green'
     }
     else if (age.value < 18) {
-          result.innerHTML='not eligibe to vote'
+          result.innerHTML='not eligible to vote'
     result.style.color='red'
     }
      else {
